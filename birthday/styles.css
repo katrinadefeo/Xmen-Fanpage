@@ -1,0 +1,142 @@
+/* Base page styling */
+body {
+    text-align: center;
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background: linear-gradient(#1A1A40, #6A0DAD); /* Gradient background */
+    color: #ffffff; /* White text color */
+    letter-spacing: 2px;    /* Adds spacing between letters */
+    line-height: 1.2;       /* Adds spacing between lines of text */
+}
+
+/* Add subtle shadow to text for better contrast */
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+    
+}
+
+/* Style for the profile image */
+#bff-img {
+    width: 140px;
+    height: 150px;
+    border-radius: 100%; /* Makes image circular */
+    border: 6px solid #FF2E63;
+    margin-bottom: 10px;
+}
+
+/* Styling the age badge */
+#bday-age {
+    background: #FF2E63;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+    color: #4F83CC;
+}
+
+/* Styling the birthdate badge */
+#bday-date {
+    margin: 0;
+    background: #FF2E63;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #4F83CC;
+}
+
+/* Center the header content vertically */
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Wrapper for each gift section */
+.gift-section {
+    margin-top: 50px;
+}
+
+/* Add spacing under the title */
+.gift-title {
+    margin-bottom: 10px;
+}
+
+/* Remove default top margin on hint text */
+.gift-hint {
+    margin-top: 0;
+}
+
+/* Adjust height of happy gift image section */
+#gift-img-happy {
+    height: 200px;
+    width: 500px;
+    
+}
+
+/* Adjust height of hot gift image section */
+#gift-img-hot {
+    height: 200px;
+    width: 500px;
+    
+}
+
+/* Adjust height of genius gift image section */
+#gift-img-genius {
+    height: 200px;
+    width: 500px;
+}
+
+/* Adjust height of genius gift image section */
+#gift-img-badass {
+    height: 200px;
+    width: 500px;
+}
+
+/* Adjust height of cheers gift image section */
+#gift-img-cheers {
+    height: 200px;
+    
+}
+
+/* Base styling for all gift image placeholders */
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid #4F83CC;
+    border-radius: 10px;
+    background-image: url("images/gift-cover.jpg"); /* Default cover image */
+    background-size: cover;
+}
+
+/* On hover, change background image to animated GIFs */
+#gift-img-happy:hover {
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExc2JidGQwZ3pmN3lkc2wxd2dyd3ZjcnU3NXVuYm9ld3R2a2Q0YXd5NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Af6ldnmNLUXDTk4oyr/giphy.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExczZweXVlaGJhdXRqN2hsbXhqN3diMXEwNHduc3IxcmtqdzRvMmFscCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sHniopj5oQSPOzEryq/giphy.gif");
+}
+
+#gift-img-genius:hover {
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3diZXhwOXB1djZhNWY5cTNhenRqcWxxaGtud2dxbXA3ZmJra2xlaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UNbw1mE5ayg4Z5cY7d/giphy.gif");
+}
+
+#gift-img-badass:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3kzbDhoanVhZTRhcWc1d2d0NTYyNmwwZm85NWx2bjZsbHl5dDFsayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EXvjpRdK2rfBAa5DN7/giphy.gif");
+}
+
+#gift-img-cheers:hover {
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDJyY3hrMWF4azgxZWd4NXB5MW1oMTdvZHUyejd1dzczY2x1OHI0eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vdWA6yzDlVDppSTWLm/giphy.gif");
+}
+
+/* Footer styling with narrower width and centering */
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+/* Link color override */
+a {
+    color: white;
+}
